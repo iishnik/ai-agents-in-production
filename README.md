@@ -42,6 +42,10 @@ None of this is new. It is ordinary engineering discipline (small changes, stric
 
 ## About
 
-Artur Vakhitov, AI automation engineer. Bali (UTC+8), working remote.
+Artur Vakhitov, AI Engineer (AI agents and automation). Bali (UTC+8), working remote.
+
+I build with AI coding agents (Claude Code). These notes were drafted with AI assistance and reviewed by me; the figures come from my own logs.
+
+Related article: [What Broke When I Let 26 AI Agents Run a Website](https://iishnik.com/en/insights/what-broke-26-ai-agents-website/)
 
 Text: MIT, like the tools. Diagrams render on GitHub (Mermaid).
